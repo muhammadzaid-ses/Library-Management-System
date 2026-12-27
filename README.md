@@ -1,3 +1,5 @@
+![Library Management project banner](docs/project-banner.svg)
+
 # Library-Management-System
 A console-based Library Management System developed in Python using Object-Oriented Programming (OOP) principles. This project simulates the core operations of a real-world library, allowing users to manage books, register members, borrow and return books, and track borrowing records through an interactive menu-driven interface.
 Features
@@ -36,3 +38,7 @@ Database integration
 Graphical User Interface (GUI)
 
 This project was built as a learning exercise to strengthen my understanding of Python and Object-Oriented Programming concepts.
+
+
+---
+[More projects](https://github.com/muhammadzaid-ses) · [LinkedIn](https://www.linkedin.com/in/muhammad-zaid-8396353a8)
