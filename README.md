@@ -1,14 +1,36 @@
 ![Library Management project banner](docs/project-banner.svg)
 
-## Project preview
+# Library Management System
 
-![Library Management portfolio illustration](https://github.com/muhammadzaid-ses/Portfolio-Website/raw/HEAD/src/art/cover-library.webp)
-
-*Project illustration from my portfolio; not a runtime screenshot.*
-
-# Library-Management-System
 A console-based Library Management System developed in Python using Object-Oriented Programming (OOP) principles. This project simulates the core operations of a real-world library, allowing users to manage books, register members, borrow and return books, and track borrowing records through an interactive menu-driven interface.
-Features
+
+## Project screens
+
+I added three copies of *Grokking Algorithms* and checked one out to a test member. The catalog then showed two available copies and one active loan.
+
+**Main menu**
+
+[![The catalog menu includes checkout, returns and active loans.](docs/screens/menu.webp)](docs/screens/menu.webp)
+
+<details>
+<summary>View book details · loan record</summary>
+
+**Book details**
+
+[![After one checkout, two of the three copies of Grokking Algorithms are available.](docs/screens/book.webp)](docs/screens/book.webp)
+
+**Loan record**
+
+[![Member 42 has borrowed book 101.](docs/screens/loans.webp)](docs/screens/loans.webp)
+
+</details>
+
+*The book and member IDs are sample data.*
+
+[Project page](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects/library) · [More projects](https://muhammad-zaid-folio.workspace-620377.chatgpt.site/projects)
+
+## Features
+
 Add, remove, search, and display books
 Register, remove, search, and display library members
 Borrow and return books
